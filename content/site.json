@@ -1,0 +1,45 @@
+{
+ "name": "Savar Public School",
+ "logo": "images/logo.jpg",
+ "short_address": "Savar, Dhaka-1340",
+ "address": "37, Uttarpara, Savar, Dhaka-1340",
+ "phone": "01914-874860",
+ "hours": "10:30 AM – 1:00 PM",
+ "facebook": "https://www.facebook.com/share/1Hc3Z1dqnV/",
+ "footer_text": "Est. 2002 · Play to Class Ten\nFounder: Late M.A. Razzak",
+ "copyright": "© 2026 Savar Public School. All rights reserved.",
+ "menu": [
+  {
+   "label": "Home",
+   "link": "#home"
+  },
+  {
+   "label": "About",
+   "link": "#about"
+  },
+  {
+   "label": "Administration",
+   "link": "#admin"
+  },
+  {
+   "label": "Notice",
+   "link": "#notice"
+  },
+  {
+   "label": "Academic",
+   "link": "#academic"
+  },
+  {
+   "label": "Gallery",
+   "link": "#gallery"
+  },
+  {
+   "label": "Admission",
+   "link": "#admission"
+  },
+  {
+   "label": "Contact",
+   "link": "#contact"
+  }
+ ]
+}
