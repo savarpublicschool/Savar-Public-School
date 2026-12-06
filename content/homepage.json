@@ -1,197 +1,197 @@
 {
- "hero": {
-  "title": "Savar Public School",
-  "subtitle": "Knowledge · Discipline · Success  |  Play to Class Ten  |  Since 2002",
-  "button_label": "Apply for Admission",
-  "button_link": "#admission",
-  "slides": [
-   "images/hero-1.jpg",
-   "images/hero-2.jpg",
-   "images/hero-3.jpg"
+  "hero": {
+    "title": "Savar Public School",
+    "subtitle": "Knowledge · Discipline · Success  |  Play to Class Ten  |  Since 2002",
+    "button_label": "Apply for Admission",
+    "button_link": "#admission",
+    "slides": [
+      "images/hero-1.jpg",
+      "images/hero-2.jpg",
+      "images/hero-3.jpg"
+    ]
+  },
+  "quick_buttons": [
+    {
+      "label": "Admission",
+      "link": "#admission",
+      "style": "primary"
+    },
+    {
+      "label": "Job Recruitment",
+      "link": "#contact",
+      "style": "dark"
+    },
+    {
+      "label": "Online Fee",
+      "link": "#contact",
+      "style": "outline"
+    }
+  ],
+  "sections": [
+    {
+      "type": "about",
+      "id": "about",
+      "style": "plain",
+      "tag": "About us",
+      "title": "A school built on knowledge and discipline",
+      "text": "Savar Public School was established in 2002 by the late M.A. Razzak and offers education from Play to Class Ten. We are committed to nurturing curious, disciplined and confident students who are ready to lead tomorrow.",
+      "pills": [
+        "Est. 2002",
+        "Play – Class 10",
+        "Savar, Dhaka"
+      ],
+      "image": "images/about.jpg"
+    },
+    {
+      "type": "people",
+      "id": "admin",
+      "style": "tinted",
+      "tag": "Administration",
+      "title": "Leadership",
+      "items": [
+        {
+          "name": "Late M.A. Razzak",
+          "role": "Founder",
+          "text": "Founded the school in 2002 with a dream of quality education for every child in Savar."
+        },
+        {
+          "name": "Principal",
+          "role": "Name to be added",
+          "text": "Message of the Principal will appear here."
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "id": "",
+      "style": "dark",
+      "tag": "Our pride",
+      "title": "Achievements in Numbers",
+      "items": [
+        {
+          "number": "300+",
+          "label": "Students"
+        },
+        {
+          "number": "15+",
+          "label": "Teachers"
+        },
+        {
+          "number": "24",
+          "label": "Years of Experience"
+        }
+      ]
+    },
+    {
+      "type": "notices",
+      "id": "notice : আগামীকাল থেকে স্কুল বন্ধ।",
+      "style": "plain",
+      "tag": "Notice board",
+      "title": "Latest Notices",
+      "items": [
+        {
+          "month": "DEC",
+          "day": "10",
+          "title": "Annual Examination Routine",
+          "note": "Sample notice"
+        },
+        {
+          "month": "DEC",
+          "day": "01",
+          "title": "Admission Open for New Session",
+          "note": "Sample notice"
+        },
+        {
+          "month": "NOV",
+          "day": "20",
+          "title": "Winter Vacation Announcement",
+          "note": "Sample notice"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "id": "academic",
+      "style": "tinted",
+      "tag": "Academic",
+      "title": "Academic Info",
+      "items": [
+        {
+          "icon": "📘",
+          "label": "Syllabus",
+          "link": ""
+        },
+        {
+          "icon": "🗓",
+          "label": "Class Routine",
+          "link": ""
+        },
+        {
+          "icon": "🏆",
+          "label": "Results",
+          "link": ""
+        },
+        {
+          "icon": "📝",
+          "label": "Exam Notice",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "",
+      "style": "plain",
+      "tag": "Success",
+      "title": "Student Achievements",
+      "items": [
+        {
+          "image": "images/achv-1.jpg",
+          "label": "",
+          "caption": "Inter-School Football Champions"
+        },
+        {
+          "image": "images/achv-2.jpg",
+          "label": "",
+          "caption": "Sports & Awards Celebration"
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "gallery",
+      "style": "tinted",
+      "tag": "Latest",
+      "title": "News & Events",
+      "items": [
+        {
+          "image": "images/news-1.jpg",
+          "label": "Event",
+          "caption": "SSC Farewell & Reception"
+        },
+        {
+          "image": "images/news-2.jpg",
+          "label": "Daily",
+          "caption": "Morning Assembly & Prayer"
+        },
+        {
+          "image": "images/news-3.jpg",
+          "label": "Academic",
+          "caption": "Classroom Examination"
+        }
+      ],
+      "button_label": "More on Facebook",
+      "button_link": "https://www.facebook.com/share/1Hc3Z1dqnV/"
+    },
+    {
+      "type": "text",
+      "id": "admission",
+      "style": "plain",
+      "tag": "Admission",
+      "title": "Join Savar Public School",
+      "text": "Admissions are open from Play to Class Ten. Visit the office during working hours or call us.",
+      "button_label": "Call: 01914-874860",
+      "button_link": "tel:+8801914874860"
+    }
   ]
- },
- "quick_buttons": [
-  {
-   "label": "Admission",
-   "link": "#admission",
-   "style": "primary"
-  },
-  {
-   "label": "Job Recruitment",
-   "link": "#contact",
-   "style": "dark"
-  },
-  {
-   "label": "Online Fee",
-   "link": "#contact",
-   "style": "outline"
-  }
- ],
- "sections": [
-  {
-   "type": "about",
-   "id": "about",
-   "style": "plain",
-   "tag": "About us",
-   "title": "A school built on knowledge and discipline",
-   "text": "Savar Public School was established in 2002 by the late M.A. Razzak and offers education from Play to Class Ten. We are committed to nurturing curious, disciplined and confident students who are ready to lead tomorrow.",
-   "pills": [
-    "Est. 2002",
-    "Play – Class 10",
-    "Savar, Dhaka"
-   ],
-   "image": "images/about.jpg"
-  },
-  {
-   "type": "people",
-   "id": "admin",
-   "style": "tinted",
-   "tag": "Administration",
-   "title": "Leadership",
-   "items": [
-    {
-     "name": "Late M.A. Razzak",
-     "role": "Founder",
-     "text": "Founded the school in 2002 with a dream of quality education for every child in Savar."
-    },
-    {
-     "name": "Principal",
-     "role": "Name to be added",
-     "text": "Message of the Principal will appear here."
-    }
-   ]
-  },
-  {
-   "type": "stats",
-   "id": "",
-   "style": "dark",
-   "tag": "Our pride",
-   "title": "Achievements in Numbers",
-   "items": [
-    {
-     "number": "300+",
-     "label": "Students"
-    },
-    {
-     "number": "15+",
-     "label": "Teachers"
-    },
-    {
-     "number": "24",
-     "label": "Years of Experience"
-    }
-   ]
-  },
-  {
-   "type": "notices",
-   "id": "notice",
-   "style": "plain",
-   "tag": "Notice board",
-   "title": "Latest Notices",
-   "items": [
-    {
-     "month": "DEC",
-     "day": "10",
-     "title": "Annual Examination Routine",
-     "note": "Sample notice"
-    },
-    {
-     "month": "DEC",
-     "day": "01",
-     "title": "Admission Open for New Session",
-     "note": "Sample notice"
-    },
-    {
-     "month": "NOV",
-     "day": "20",
-     "title": "Winter Vacation Announcement",
-     "note": "Sample notice"
-    }
-   ]
-  },
-  {
-   "type": "cards",
-   "id": "academic",
-   "style": "tinted",
-   "tag": "Academic",
-   "title": "Academic Info",
-   "items": [
-    {
-     "icon": "📘",
-     "label": "Syllabus",
-     "link": ""
-    },
-    {
-     "icon": "🗓",
-     "label": "Class Routine",
-     "link": ""
-    },
-    {
-     "icon": "🏆",
-     "label": "Results",
-     "link": ""
-    },
-    {
-     "icon": "📝",
-     "label": "Exam Notice",
-     "link": ""
-    }
-   ]
-  },
-  {
-   "type": "gallery",
-   "id": "",
-   "style": "plain",
-   "tag": "Success",
-   "title": "Student Achievements",
-   "items": [
-    {
-     "image": "images/achv-1.jpg",
-     "label": "",
-     "caption": "Inter-School Football Champions"
-    },
-    {
-     "image": "images/achv-2.jpg",
-     "label": "",
-     "caption": "Sports & Awards Celebration"
-    }
-   ]
-  },
-  {
-   "type": "gallery",
-   "id": "gallery",
-   "style": "tinted",
-   "tag": "Latest",
-   "title": "News & Events",
-   "items": [
-    {
-     "image": "images/news-1.jpg",
-     "label": "Event",
-     "caption": "SSC Farewell & Reception"
-    },
-    {
-     "image": "images/news-2.jpg",
-     "label": "Daily",
-     "caption": "Morning Assembly & Prayer"
-    },
-    {
-     "image": "images/news-3.jpg",
-     "label": "Academic",
-     "caption": "Classroom Examination"
-    }
-   ],
-   "button_label": "More on Facebook",
-   "button_link": "https://www.facebook.com/share/1Hc3Z1dqnV/"
-  },
-  {
-   "type": "text",
-   "id": "admission",
-   "style": "plain",
-   "tag": "Admission",
-   "title": "Join Savar Public School",
-   "text": "Admissions are open from Play to Class Ten. Visit the office during working hours or call us.",
-   "button_label": "Call: 01914-874860",
-   "button_link": "tel:+8801914874860"
-  }
- ]
 }
